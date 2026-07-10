@@ -1,5 +1,3 @@
-Type-Or-Die 
-
 A high-stakes, fast-paced speed typing game built to test your accuracy and reflexes under pressure. Type the words correctly before time runs out or it's game over!
 
 **Project History:** This game was originally engineered using **Python and Pygame** as a desktop application before being completely refactored into a modern, web-accessible application using native frontend web standards.
